@@ -1,6 +1,10 @@
-# JLPTMaster Backend — Go Gin Clean Architecture + OpenJLPT SQLite + Windows VOICEVOX
+<img src="assets/logo/koyukistudy.svg" width="96" alt="">
 
-Offline-first backend service for **JLPTMaster (JLPT N4 & N3 Personal Study Web Application)** built with **Go (Gin)**, **Modular Clean Architecture**, **SQLite**, **OpenJLPT Dataset (`evanclan/OpenJLPT`)**, **Windows Host VOICEVOX TTS Bridge (from WSL2)**, and **Local AI Tutor (Ollama + Offline OpenJLPT Sensei Fallback)**.
+# KoyukiStudy Backend (`koyukistudy-be`)
+
+Offline-first backend service for **KoyukiStudy** (JLPT N4 & N3 Personal Study Web Application) — bagian dari **Koyuki Ecosystem** — built with **Go (Gin)**, **Modular Clean Architecture**, **SQLite**, **OpenJLPT Dataset (`evanclan/OpenJLPT`)**, **Windows Host VOICEVOX TTS Bridge (from WSL2)**, and **Local AI Tutor (Ollama + Offline OpenJLPT Sensei Fallback)**.
+
+- Frontend repository: **[koyukistudy-fe](https://github.com/deriana/koyukistudy-fe)**
 
 ---
 
@@ -41,3 +45,15 @@ go run ./cmd/api
 ./bin/jlptmaster-api
 ```
 Server listens at **`http://localhost:8090`**.
+
+---
+
+## Koyuki Ecosystem
+
+| Project | Description |
+| --- | --- |
+| **[Koyuki Shell](https://github.com/deriana/koyukishell)** | Hyprland desktop shell built with Quickshell |
+| **[KoyukiPlay](https://github.com/deriana/koyukiplay)** | Native C++20 media playback & SIMD audio DSP engine |
+| **[KoyukiWatch](https://github.com/deriana/koyukiwatch)** | Local & multi-source desktop media app for anime, movies & music |
+| **[KoyukiPet](https://github.com/deriana/koyukipet)** | Live2D AI desktop companion |
+| **[KoyukiStudy](https://github.com/deriana/koyukistudy-fe)** · **[API](https://github.com/deriana/koyukistudy-be)** | Offline-first JLPT Japanese study app *(this repo)* |
